@@ -23,7 +23,7 @@ The project involved:
 - Survival probability drops most sharply within the first 60 months after diagnosis
 
 ## Dataset
-This project uses a breast cancer dataset (METABRIC) provided by the course instructor.
+This project uses a breast cancer dataset (METABRIC).
 Due to data usage restrictions, the dataset is not included in this repository.
 Please contact the instructor or use your own copy to reproduce the results.
 
